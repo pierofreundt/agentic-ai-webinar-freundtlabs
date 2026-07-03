@@ -1,0 +1,12 @@
+# Variables de entorno con claves reales
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Datos generados en tiempo de ejecucion
+faiss_index/
+logs/
