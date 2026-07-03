@@ -236,7 +236,8 @@ cat logs/langgraph_log.jsonl          # log del flujo de LangGraph
 Freundt Labs es una comunidad educativa de inteligencia artificial en Latinoamérica.
 
 - Web: [freundtlabs.com](https://freundtlabs.com)
-- Correo: hola@freundtlabs.com
+- Correo: operaciones@freundtlabs.com
+- Comunidad de WhatsApp: [chat.whatsapp.com/JSUD3PX5oiDKxuMKuXd7vC](https://chat.whatsapp.com/JSUD3PX5oiDKxuMKuXd7vC)
 
 ---
 
